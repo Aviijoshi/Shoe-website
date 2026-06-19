@@ -1,0 +1,107 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Courier New', Courier, monospace,sans-serif;
+
+    font-optical-sizing: auto;
+}
+
+main{
+    padding-top: 40px;
+    display: flex;
+    gap: 16px;
+    max-width: 1174px;
+    margin: 0 auto;
+}
+
+.images_section{
+    display: flex;
+    gap: 16px;
+}
+aside{
+    display: flex;
+    flex-direction: column;
+}
+
+.content{
+    display: flex;
+    flex-direction: column;
+
+}
+.content_header{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+.green_text{
+    color: rgb(57, 114, 0);
+    font-size: 24px;
+    font-weight: 600;
+}
+h1{
+    font-size: 36px;
+}
+h4{
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.price{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 8px;
+    margin-bottom: 8px;
+
+    h2{
+    font-size: 24px;
+    font-weight: 600;
+}
+
+p{
+    font-size: 16px;
+    font-weight: 600;
+    color: rgba(0,0,0,0.5);
+}
+}
+
+
+.sizes{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4px;
+    margin-bottom: 20px;
+}
+.size{
+    border: 1px solid rgb(0, 0, 0);
+    text-align: center;
+    font-weight: 20px;
+    cursor: pointer;
+}
+
+.buttons{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+button{
+    padding: 10px;
+    border-radius: 25px;
+    cursor: pointer;
+    &:hover{
+        opacity: 0.6;
+    }
+    &:first-child{
+        background: black;
+        color: white;
+    }
+    &:last-child{
+        background-color: white;
+        color:black;
+        border: 1px solid black;
+    }
+}
